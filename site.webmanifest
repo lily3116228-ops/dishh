@@ -1,0 +1,24 @@
+{
+  "name": "dishh",
+  "short_name": "dishh",
+  "description": "get the recipe, skip the story",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf0f3",
+  "theme_color": "#d4457a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
